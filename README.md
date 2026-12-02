@@ -6,7 +6,7 @@ menangkap sinyal itu, ESP32 menerjemahkan kodenya, lalu menyalakan atau
 mematikan relay sesuai tombol yang ditekan. Dari sofa, lampu dan kipas bisa
 dikendalikan tanpa beli remote baru.
 
-Video: link menyusul setelah upload
+Video: https://youtube.com/shorts/pXhsMTj_tco
 
 ## Yang dibutuhkan
 
